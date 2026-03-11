@@ -16,6 +16,8 @@ pkgs.python3Packages.buildPythonPackage {
     cryptography
   ];
 
+  pythonRemoveDeps = [ "asyncio" ];
+
   pythonImportsCheck = [ "pybtool" ];
 
   meta = with pkgs.lib; {

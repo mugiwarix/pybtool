@@ -4,3 +4,4 @@ simola_test.py
 *.egg-info
 bdist*
 build
+result/
